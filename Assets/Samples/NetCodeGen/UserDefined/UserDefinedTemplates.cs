@@ -38,7 +38,7 @@ namespace Unity.Netcode.Generators
                     SupportCommand = true,
                     Composite = false,
                     Template = "NetCode.GhostSnapshotValueUInt.cs",
-                    TemplateOverride = "PreserializeBoolTest",
+                    TemplateOverride = "",
                     SubType = GhostFieldSubType.BoolTest
                 }
             });
